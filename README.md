@@ -13,4 +13,3 @@ Go · distributed systems · observability · LLM/RAG · Docker · CI/CD
 
 ### Side projects
 - [foundryvtt-searchers-of-the-unknown](https://github.com/carlRondoni/foundryvtt-searchers-of-the-unknown) – Foundry VTT game system for an old-school RPG (JavaScript)
-- [rust-learn-jp-cli](https://github.com/carlRondoni/rust-learn-jp-cli) – Small Rust CLI to practice kana
